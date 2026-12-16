@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyparsing
-  version: "3.3.3"
+  version: "3.3.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyparsing-${{ version }}.tar.gz
-  sha256: 928ae7e20211f3b6f3915a72f06a0cfd29ab9d24279dd6346b6b1a7146397d36
+  sha256: dc235457bb2f8ec8dd7c902195634c4287a65c7a8cd616570a530538299fc260
 
 build:
   number: 0
